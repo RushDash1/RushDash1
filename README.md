@@ -1,4 +1,4 @@
-![Texto alternativo](https://pin.it/73yoUUMyW)
+![Texto alternativo](https://github.com/RushDash1/RushDash1/blob/d8f29419431fc03d0f304287041fb2b03c450818/97047fb641b443efb7d225d2fefc7cb0.gif)
 
 <!--
 **RushDash1/RushDash1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
