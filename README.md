@@ -8,7 +8,7 @@ I am usually part of several fandoms.
 Go, Go Sonic!
 
 ![Texto alt](https://github.com/RushDash1/RushDash1/blob/d0bbec5e9569946e57d495aee7e8accb97eae484/b38a894cb414c4be67258803e4f3e054.jpg)
-Sometimes memories are beautiful.
+True friends cannot be bought.
 
 <!--
 **RushDash1/RushDash1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
