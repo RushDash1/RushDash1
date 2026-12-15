@@ -4,7 +4,8 @@ I like meeting new people, even though sometimes I’m absent. (patience)
 
 I am usually part of several fandoms.
 
-![Texto alternativo](https://github.com/RushDash1/RushDash1/blob/40e998e24ea8fdafb19df27dc56cc6a9bbc5dc19/42cd94ffc47c52f8447c286868345f5c.gif)
+![Texto alternativo](https://github.com/RushDash1/RushDash1/blob/40e998e24ea8fdafb19df27dc56cc6a9bbc5dc19/42cd94ffc47c52f8447c286868345f5c.gif) 
+Go, Go Sonic!
 <!--
 **RushDash1/RushDash1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
