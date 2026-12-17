@@ -14,6 +14,7 @@ Go, Go Sonic!
 
 𝕶𝖓𝖚𝖈𝖐𝖑𝖊𝖘 𝖙𝖍𝖊 𝕰𝖈𝖍𝖎𝖉𝖓𝖆:like a reliable friend, a friendly rival, and a very strong ally. 
 
+![Texto alt](https://github.com/RushDash1/RushDash1/blob/33756eb28a6428aee4157a10d67bbccdbde4ec42/56e79498e76f1f41b03288330edaa3e4.jpg)
 <!--
 **RushDash1/RushDash1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
