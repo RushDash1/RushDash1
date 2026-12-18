@@ -14,7 +14,8 @@ Go, Go Sonic!
 
 𝕶𝖓𝖚𝖈𝖐𝖑𝖊𝖘 𝖙𝖍𝖊 𝕰𝖈𝖍𝖎𝖉𝖓𝖆:like a reliable friend, a friendly rival, and a very strong ally. 
 
-
+![Texto alt](https://github.com/RushDash1/RushDash1/blob/295d7ce987b02e8a56938e48241556097b7698a7/94b8e592d84108d75b48c1934055af32.jpg)
+I like Sonamy.
 <!--
 **RushDash1/RushDash1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
