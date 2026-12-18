@@ -18,6 +18,11 @@ Go, Go Sonic!
 - - - - - - - - - - - - - - - - - - - - - - - - 
 ![Texto alt](https://github.com/RushDash1/RushDash1/blob/295d7ce987b02e8a56938e48241556097b7698a7/94b8e592d84108d75b48c1934055af32.jpg)
 I like Sonamy.
+
+------------------------------------------------
+![Texto alt](https://github.com/RushDash1/RushDash1/blob/3436c6895e58595cccbeadb45e807106a4cf817d/4cc167f92824eb6774e90c8dfe858216.jpg)
+I’m also a fan of Blackwood and his ship with Blaze.
+
 <!--
 **RushDash1/RushDash1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
