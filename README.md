@@ -20,6 +20,8 @@ Go, Go Sonic!
 I like Sonamy.
 
 ------------------------------------------------
+![Texto alt](https://github.com/RushDash1/RushDash1/blob/5e06967b09a89f7a54026b59167e77f855423526/4cc167f92824eb6774e90c8dfe858216.jpg)
+
 Blackwood el Armiño: the lord of the Castle of Sylvania. I’m also a fan of Blackwood and his ship with Blaze. He belongs to an ancient noble family that built and inherited Sylvania Castle (dating back to his ancestor, Blackwood the First). Although his lineage was once seen as the protector of the area, the villagers eventually turned against them, and Blackwood ended up allying himself with the Mysterious Villain.
 
 <!--
