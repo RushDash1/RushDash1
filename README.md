@@ -16,7 +16,7 @@ Go, Go Sonic!
 
 𝕶𝖓𝖚𝖈𝖐𝖑𝖊𝖘 𝖙𝖍𝖊 𝕰𝖈𝖍𝖎𝖉𝖓𝖆:like a reliable friend, a friendly rival, and a very strong ally, A great companion, too.
 - - - - - - - - - - - - - - - - - - - - - - - - 
-![Texto alt](https://github.com/RushDash1/RushDash1/blob/295d7ce987b02e8a56938e48241556097b7698a7/94b8e592d84108d75b48c1934055af32.jpg)
+![Texto alt](https://github.com/RushDash1/RushDash1/blob/e2bee7aa0394a10ac2df34c09952e4e64240ce16/1cad8cb55ad78686a6e149734fd82d20.jpg)
 I like Sonamy.
 
 ------------------------------------------------
