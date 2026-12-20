@@ -17,6 +17,8 @@ Go, Go Sonic!
 ![Texto alt](https://github.com/RushDash1/RushDash1/blob/e2bee7aa0394a10ac2df34c09952e4e64240ce16/1cad8cb55ad78686a6e149734fd82d20.jpg)
 I like Sonamy.
 
+as the group’s emotional anchor: someone with genuine empathy who looks after others and reminds them that it’s worth pausing to catch one’s breath every now and then. “I don’t want a cage; I want someone who runs alongside me.”
+
 ------------------------------------------------
 
 
