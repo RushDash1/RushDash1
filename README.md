@@ -9,10 +9,8 @@ Go, Go Sonic!
 
 - - - - - - - - - - - - - - - - - - - - - - - - 
 
-![Texto alt](https://github.com/RushDash1/RushDash1/blob/d0bbec5e9569946e57d495aee7e8accb97eae484/b38a894cb414c4be67258803e4f3e054.jpg)
+![Texto alt](https://github.com/RushDash1/RushDash1/blob/be6543d443bd3cf97a3701fae11c4ab2d47cf8f8/fedb833c5ceff0e847add9f9d7329313.jpg)
 𝑴𝒊𝒍𝒆𝒔 "𝑻𝒂𝒊𝒍𝒔" 𝑷𝒓𝒐𝒘𝒆𝒓: Right-hand man and the younger brother he never had: I have great faith in his intelligence, I value his loyalty, and I will always protect him. 
-
-𝒜𝓂𝓎 ℛℴ𝓈ℯ: A friend whom I value highly and whom I also trust. I cherish her friendship.
 
 𝕶𝖓𝖚𝖈𝖐𝖑𝖊𝖘 𝖙𝖍𝖊 𝕰𝖈𝖍𝖎𝖉𝖓𝖆:like a reliable friend, a friendly rival, and a very strong ally, A great companion, too.
 - - - - - - - - - - - - - - - - - - - - - - - - 
